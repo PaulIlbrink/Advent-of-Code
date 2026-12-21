@@ -85,7 +85,7 @@ async function runSolution(year: string, day?: string, benchmark = false) {
       );
       totalElapsedTime += avgTime;
     } catch (error) {
-      console.error(`Error running Day ${d}:`, error.message);
+      console.error(`Error running Day ${d}:`, (error as Error).message);
     }
   }
 

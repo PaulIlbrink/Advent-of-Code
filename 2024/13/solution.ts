@@ -83,7 +83,7 @@ export const parseInput = (input: string): void => {
     if (machineGroups.length === inputPatterns.length) {
       machines.push(
         ["a", "b", "prize"].reduce<Partial<Machine>>((machine, prop, i) => {
-          machine[prop as keyof Machine] = {
+          machine[prop as "a" | "b" | "prize"] = {
             x: Number(machineGroups[i].x),
             y: Number(machineGroups[i].y),
           };
